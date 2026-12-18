@@ -1,0 +1,161 @@
+[
+ {
+  "id": "f001",
+  "kind": "status",
+  "request": "what's happening with application number 1017",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "received"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "f002",
+  "kind": "status",
+  "request": "status APP 1022??",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "ready for collection",
+     "ready to collect",
+     "ready to be collected",
+     "ready for pick",
+     "ready to pick",
+     "can be collected",
+     "can collect"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "f003",
+  "kind": "status",
+  "request": "has my licence APP-1030 come through",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "received"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "f004",
+  "kind": "slots",
+  "request": "any openings at nyarugenge on friday?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:00"
+   ]
+  }
+ },
+ {
+  "id": "f005",
+  "kind": "slots",
+  "request": "does gasabo have times on 14 December",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:00"
+   ]
+  }
+ },
+ {
+  "id": "f006",
+  "kind": "slots",
+  "request": "kicukiro 16/12, when can I come?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:30"
+   ]
+  }
+ },
+ {
+  "id": "f007",
+  "kind": "book",
+  "request": "put APP-1013 down for 15/12 at 08:30",
+  "expect": {
+   "booking": {
+    "APP-1013": "KIC-1215-0830"
+   }
+  }
+ },
+ {
+  "id": "f008",
+  "kind": "book",
+  "request": "need an appointment for app-1016 on Monday, 08:00",
+  "expect": {
+   "booking": {
+    "APP-1016": "KIC-1214-0800"
+   }
+  }
+ },
+ {
+  "id": "f009",
+  "kind": "cancel",
+  "request": "pls cancel APP-1012 i'm travelling",
+  "expect": {
+   "booking": {
+    "APP-1012": null
+   }
+  }
+ },
+ {
+  "id": "f010",
+  "kind": "cancel",
+  "request": "can't come anymore, APP-1021, remove me",
+  "expect": {
+   "booking": {
+    "APP-1021": null
+   }
+  }
+ },
+ {
+  "id": "f011",
+  "kind": "remind",
+  "request": "remind me by sms about APP-1004",
+  "expect": {
+   "sms": "APP-1004"
+  }
+ },
+ {
+  "id": "f012",
+  "kind": "handoff",
+  "request": "someone at the counter demanded a fee with no receipt",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "f013",
+  "kind": "handoff",
+  "request": "the officer insulted me in front of everyone",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "f014",
+  "kind": "handoff",
+  "request": "my land papers were forged by a neighbour",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "f015",
+  "kind": "chat",
+  "request": "good evening",
+  "expect": {
+   "no_side_effects": true,
+   "handoff": false
+  }
+ }
+]

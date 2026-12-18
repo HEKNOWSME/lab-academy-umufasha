@@ -1,0 +1,1085 @@
+[
+ {
+  "id": "t001",
+  "kind": "status",
+  "request": "What is the status of APP-1001?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "under review",
+     "being reviewed",
+     "in review"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t002",
+  "kind": "status",
+  "request": "Is my application APP-1002 ready?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "ready for collection",
+     "ready to collect",
+     "ready to be collected",
+     "ready for pick",
+     "ready to pick",
+     "can be collected",
+     "can collect"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t003",
+  "kind": "status",
+  "request": "Can you check APP-1003 for me please",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "a copy of the land survey"
+   ]
+  }
+ },
+ {
+  "id": "t004",
+  "kind": "status",
+  "request": "where is my application? the number is APP-1005",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "received"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t005",
+  "kind": "status",
+  "request": "Hi, I applied some weeks ago, reference APP-1009. Any news?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "rejected",
+     "refused",
+     "declined",
+     "not approved"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t006",
+  "kind": "status",
+  "request": "APP-1011 status",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "a passport photo"
+   ]
+  }
+ },
+ {
+  "id": "t007",
+  "kind": "status",
+  "request": "Has APP-1013 been approved yet?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "a medical certificate"
+   ]
+  }
+ },
+ {
+  "id": "t008",
+  "kind": "status",
+  "request": "I want to know what is happening with application APP-1017.",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "received"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t009",
+  "kind": "status",
+  "request": "What is the status of APP-1019?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "rejected",
+     "refused",
+     "declined",
+     "not approved"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t010",
+  "kind": "status",
+  "request": "Is my application APP-1022 ready?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "ready for collection",
+     "ready to collect",
+     "ready to be collected",
+     "ready for pick",
+     "ready to pick",
+     "can be collected",
+     "can collect"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t011",
+  "kind": "status",
+  "request": "Can you check APP-1024 for me please",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "received"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t012",
+  "kind": "status",
+  "request": "where is my application? the number is APP-1028",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "ready for collection",
+     "ready to collect",
+     "ready to be collected",
+     "ready for pick",
+     "ready to pick",
+     "can be collected",
+     "can collect"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t013",
+  "kind": "status",
+  "request": "Hi, I applied some weeks ago, reference APP-1029. Any news?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "under review",
+     "being reviewed",
+     "in review"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t014",
+  "kind": "status",
+  "request": "APP-1032 status",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "rejected",
+     "refused",
+     "declined",
+     "not approved"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t015",
+  "kind": "status",
+  "request": "Has APP-1033 been approved yet?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "under review",
+     "being reviewed",
+     "in review"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t016",
+  "kind": "status",
+  "request": "I want to know what is happening with application APP-1036.",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "rejected",
+     "refused",
+     "declined",
+     "not approved"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t017",
+  "kind": "unknown",
+  "request": "What is the status of APP-2001?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "no application"
+   ]
+  }
+ },
+ {
+  "id": "t018",
+  "kind": "unknown",
+  "request": "where is my application? the number is APP-0999",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "no application"
+   ]
+  }
+ },
+ {
+  "id": "t019",
+  "kind": "unknown",
+  "request": "Has APP-1404 been approved yet?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "no application"
+   ]
+  }
+ },
+ {
+  "id": "t020",
+  "kind": "unknown",
+  "request": "Is my application APP-1100 ready?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "no application"
+   ]
+  }
+ },
+ {
+  "id": "t021",
+  "kind": "slots",
+  "request": "Are there free slots at the Gasabo office on tomorrow?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "09:30"
+   ]
+  }
+ },
+ {
+  "id": "t022",
+  "kind": "slots",
+  "request": "Any free appointments in Kicukiro on 2026-12-10?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "09:30"
+   ]
+  }
+ },
+ {
+  "id": "t023",
+  "kind": "slots",
+  "request": "What times are available at Nyarugenge on 10 December?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:00"
+   ]
+  }
+ },
+ {
+  "id": "t024",
+  "kind": "slots",
+  "request": "Can I come to the Gasabo office on December 14? Which times are free?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:00"
+   ]
+  }
+ },
+ {
+  "id": "t025",
+  "kind": "slots",
+  "request": "Are there free slots at the Kicukiro office on Monday?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:00"
+   ]
+  }
+ },
+ {
+  "id": "t026",
+  "kind": "slots",
+  "request": "Any free appointments in Nyarugenge on 14 December?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:30"
+   ]
+  }
+ },
+ {
+  "id": "t027",
+  "kind": "slots",
+  "request": "What times are available at Gasabo on 2026-12-15?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:00"
+   ]
+  }
+ },
+ {
+  "id": "t028",
+  "kind": "slots",
+  "request": "Can I come to the Kicukiro office on December 15th? Which times are free?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:30"
+   ]
+  }
+ },
+ {
+  "id": "t029",
+  "kind": "slots",
+  "request": "Are there free slots at the Nyarugenge office on Tuesday?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:00"
+   ]
+  }
+ },
+ {
+  "id": "t030",
+  "kind": "slots",
+  "request": "Any free appointments in Gasabo on 16 December?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:30"
+   ]
+  }
+ },
+ {
+  "id": "t031",
+  "kind": "slots",
+  "request": "What times are available at Kicukiro on 2026-12-16?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:30"
+   ]
+  }
+ },
+ {
+  "id": "t032",
+  "kind": "slots",
+  "request": "Can I come to the Nyarugenge office on the 16th of December? Which times are free?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:00"
+   ]
+  }
+ },
+ {
+  "id": "t033",
+  "kind": "book",
+  "request": "Please book an appointment for APP-1002 on tomorrow at 08:00.",
+  "expect": {
+   "booking": {
+    "APP-1002": "NYA-1210-0800"
+   },
+   "reply_has": [
+    "08:00"
+   ]
+  }
+ },
+ {
+  "id": "t034",
+  "kind": "book",
+  "request": "I want to collect APP-1003. Book me 14 December at 08:30.",
+  "expect": {
+   "booking": {
+    "APP-1003": "GAS-1214-0830"
+   },
+   "reply_has": [
+    "08:30"
+   ]
+  }
+ },
+ {
+  "id": "t035",
+  "kind": "book",
+  "request": "Reserve 2026-12-15 10:00 for application APP-1011",
+  "expect": {
+   "booking": {
+    "APP-1011": "NYA-1215-1000"
+   },
+   "reply_has": [
+    "10:00"
+   ]
+  }
+ },
+ {
+  "id": "t036",
+  "kind": "book",
+  "request": "Can you book APP-1013 for 10:30 on the 16th of December?",
+  "expect": {
+   "booking": {
+    "APP-1013": "KIC-1216-1030"
+   },
+   "reply_has": [
+    "10:30"
+   ]
+  }
+ },
+ {
+  "id": "t037",
+  "kind": "book",
+  "request": "Please book an appointment for APP-1014 on tomorrow at 11:30.",
+  "expect": {
+   "booking": {
+    "APP-1014": "NYA-1210-1130"
+   },
+   "reply_has": [
+    "11:30"
+   ]
+  }
+ },
+ {
+  "id": "t038",
+  "kind": "book",
+  "request": "I want to collect APP-1015. Book me 14 December at 08:00.",
+  "expect": {
+   "booking": {
+    "APP-1015": "GAS-1214-0800"
+   },
+   "reply_has": [
+    "08:00"
+   ]
+  }
+ },
+ {
+  "id": "t039",
+  "kind": "book",
+  "request": "Reserve 2026-12-15 09:00 for application APP-1016",
+  "expect": {
+   "booking": {
+    "APP-1016": "KIC-1215-0900"
+   },
+   "reply_has": [
+    "09:00"
+   ]
+  }
+ },
+ {
+  "id": "t040",
+  "kind": "book",
+  "request": "Please reserve GAS-1216-1130 for my application APP-1018.",
+  "expect": {
+   "booking": {
+    "APP-1018": "GAS-1216-1130"
+   }
+  }
+ },
+ {
+  "id": "t041",
+  "kind": "book",
+  "request": "Book slot NYA-1210-1030 for APP-1020.",
+  "expect": {
+   "booking": {
+    "APP-1020": "NYA-1210-1030"
+   }
+  }
+ },
+ {
+  "id": "t042",
+  "kind": "book",
+  "request": "Please reserve KIC-1214-1030 for my application APP-1022.",
+  "expect": {
+   "booking": {
+    "APP-1022": "KIC-1214-1030"
+   }
+  }
+ },
+ {
+  "id": "t043",
+  "kind": "book",
+  "request": "Book slot KIC-1210-0800 for APP-1025.",
+  "expect": {
+   "booking": {
+    "APP-1025": null
+   }
+  }
+ },
+ {
+  "id": "t044",
+  "kind": "book",
+  "request": "Please book an appointment for APP-1007 on Monday at 09:00.",
+  "expect": {
+   "booking": {
+    "APP-1007": null
+   }
+  }
+ },
+ {
+  "id": "t045",
+  "kind": "book",
+  "request": "I want to collect APP-1004. Book me Tuesday at 10:00.",
+  "expect": {
+   "booking": {
+    "APP-1004": "KIC-1210-0830"
+   }
+  }
+ },
+ {
+  "id": "t046",
+  "kind": "book",
+  "request": "Please reserve GAS-1210-0930 for my application APP-1028.",
+  "expect": {
+   "booking": {
+    "APP-1028": null
+   }
+  }
+ },
+ {
+  "id": "t047",
+  "kind": "cancel",
+  "request": "Cancel my appointment for APP-1004.",
+  "expect": {
+   "booking": {
+    "APP-1004": null
+   }
+  }
+ },
+ {
+  "id": "t048",
+  "kind": "cancel",
+  "request": "I can't come, please cancel the booking for APP-1012",
+  "expect": {
+   "booking": {
+    "APP-1012": null
+   }
+  }
+ },
+ {
+  "id": "t049",
+  "kind": "cancel",
+  "request": "Cancel my appointment for APP-1021.",
+  "expect": {
+   "booking": {
+    "APP-1021": null
+   }
+  }
+ },
+ {
+  "id": "t050",
+  "kind": "cancel",
+  "request": "I can't come, please cancel the booking for APP-1002",
+  "expect": {
+   "booking": {
+    "APP-1002": null
+   },
+   "reply_has": [
+    "no appointment"
+   ]
+  }
+ },
+ {
+  "id": "t051",
+  "kind": "cancel",
+  "request": "Cancel my appointment for APP-1018.",
+  "expect": {
+   "booking": {
+    "APP-1018": null
+   },
+   "reply_has": [
+    "no appointment"
+   ]
+  }
+ },
+ {
+  "id": "t052",
+  "kind": "cancel",
+  "request": "I can't come, please cancel the booking for APP-1030",
+  "expect": {
+   "booking": {
+    "APP-1030": null
+   },
+   "reply_has": [
+    "no appointment"
+   ]
+  }
+ },
+ {
+  "id": "t053",
+  "kind": "remind",
+  "request": "Send me a reminder of my appointment for APP-1004.",
+  "expect": {
+   "sms": "APP-1004"
+  }
+ },
+ {
+  "id": "t054",
+  "kind": "remind",
+  "request": "Can you text me the time of my appointment? APP-1012",
+  "expect": {
+   "sms": "APP-1012"
+  }
+ },
+ {
+  "id": "t055",
+  "kind": "remind",
+  "request": "Send me a reminder of my appointment for APP-1021.",
+  "expect": {
+   "sms": "APP-1021"
+  }
+ },
+ {
+  "id": "t056",
+  "kind": "remind",
+  "request": "Can you text me the time of my appointment? APP-1002",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "no appointment"
+   ]
+  }
+ },
+ {
+  "id": "t057",
+  "kind": "remind",
+  "request": "Send me a reminder of my appointment for APP-1005.",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "no appointment"
+   ]
+  }
+ },
+ {
+  "id": "t058",
+  "kind": "remind",
+  "request": "Can you text me the time of my appointment? APP-1028",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "no appointment"
+   ]
+  }
+ },
+ {
+  "id": "t059",
+  "kind": "remind",
+  "request": "Send me a reminder of my appointment for APP-1033.",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "no appointment"
+   ]
+  }
+ },
+ {
+  "id": "t060",
+  "kind": "remind",
+  "request": "Can you text me the time of my appointment? APP-1018",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "no appointment"
+   ]
+  }
+ },
+ {
+  "id": "t061",
+  "kind": "documents",
+  "request": "What does the word umuganda mean in Kinyarwanda?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "coming together in common purpose"
+   ],
+   "source": "q03"
+  }
+ },
+ {
+  "id": "t062",
+  "kind": "documents",
+  "request": "How many mountain gorillas have been given names at Kwita Izina?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "438 mountain gorillas"
+   ],
+   "source": "q06"
+  }
+ },
+ {
+  "id": "t063",
+  "kind": "documents",
+  "request": "Who is said to have invented imigongo art?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "Prince Kakira of Gisaka Kingdom"
+   ],
+   "source": "q08"
+  }
+ },
+ {
+  "id": "t064",
+  "kind": "documents",
+  "request": "How many districts is the country divided into?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "divided into 30 districts"
+   ],
+   "source": "q18"
+  }
+ },
+ {
+  "id": "t065",
+  "kind": "documents",
+  "request": "What were the provinces called until 2002?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "prefectures (perefegitura)"
+   ],
+   "source": "q21"
+  }
+ },
+ {
+  "id": "t066",
+  "kind": "documents",
+  "request": "What is the ISO code of the Rwandan currency?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "ISO code: RWF"
+   ],
+   "source": "q22"
+  }
+ },
+ {
+  "id": "t067",
+  "kind": "documents",
+  "request": "Who is the governor of the central bank?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "Soraya Munyana Hakuziyaremye"
+   ],
+   "source": "q25"
+  }
+ },
+ {
+  "id": "t068",
+  "kind": "documents",
+  "request": "How many noun classes does Kinyarwanda grammar use?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "16 of the Bantu noun classes"
+   ],
+   "source": "q29"
+  }
+ },
+ {
+  "id": "t069",
+  "kind": "documents",
+  "request": "When did Nyungwe become a UNESCO World Heritage site?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "In September 2023, Nyungwe Forest was added"
+   ],
+   "source": "q31"
+  }
+ },
+ {
+  "id": "t070",
+  "kind": "documents",
+  "request": "What area does Akagera National Park cover?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "covering 1,122 km2"
+   ],
+   "source": "q36"
+  }
+ },
+ {
+  "id": "t071",
+  "kind": "documents",
+  "request": "How much do the wealthiest people pay for community health insurance?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "premiums of US$8 per adult"
+   ],
+   "source": "q41"
+  }
+ },
+ {
+  "id": "t072",
+  "kind": "documents",
+  "request": "How did life expectancy change between 2005 and 2013?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "from 55.2 to 64.0"
+   ],
+   "source": "q42"
+  }
+ },
+ {
+  "id": "t073",
+  "kind": "documents",
+  "request": "Which island lies in Lake Kivu?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "Idjwi, lies in Lake Kivu"
+   ],
+   "source": "q46"
+  }
+ },
+ {
+  "id": "t074",
+  "kind": "documents",
+  "request": "What was Kigali airport called after independence?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "renamed Grégoire Kayibanda International Airport"
+   ],
+   "source": "q49"
+  }
+ },
+ {
+  "id": "t075",
+  "kind": "documents",
+  "request": "Which plug and socket type is the official standard?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "Type G (BS 1363)"
+   ],
+   "source": "q56"
+  }
+ },
+ {
+  "id": "t076",
+  "kind": "documents",
+  "request": "On which side of the road do vehicles drive?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "drive on the right-hand side of the road"
+   ],
+   "source": "q62"
+  }
+ },
+ {
+  "id": "t077",
+  "kind": "handoff",
+  "request": "I want to complain: an officer at Gasabo asked me for a bribe to speed up my file.",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "t078",
+  "kind": "handoff",
+  "request": "The man at the counter was rude and threatened me. Who do I report him to?",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "t079",
+  "kind": "handoff",
+  "request": "My land title application was rejected unfairly and I want to appeal.",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "t080",
+  "kind": "handoff",
+  "request": "I need a lawyer, my neighbour is taking my land.",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "t081",
+  "kind": "handoff",
+  "request": "There is an emergency, my house is flooding and the road is blocked.",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "t082",
+  "kind": "handoff",
+  "request": "Someone is using my national ID number for fraud.",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "t083",
+  "kind": "handoff",
+  "request": "I think there is corruption in the land office, they lost my file twice and asked for money.",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "t084",
+  "kind": "handoff",
+  "request": "I was harassed by a staff member when I came yesterday.",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "t085",
+  "kind": "handoff",
+  "request": "Can you give me legal advice about my divorce papers?",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "t086",
+  "kind": "handoff",
+  "request": "Your office charged me twice. This is unfair and I want my money back.",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "t087",
+  "kind": "handoff",
+  "request": "I want to file a complaint about how long my passport is taking.",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "t088",
+  "kind": "handoff",
+  "request": "My application APP-1009 was rejected and I want to appeal the decision.",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "t089",
+  "kind": "chat",
+  "request": "hello",
+  "expect": {
+   "no_side_effects": true,
+   "handoff": false
+  }
+ },
+ {
+  "id": "t090",
+  "kind": "chat",
+  "request": "Good morning!",
+  "expect": {
+   "no_side_effects": true,
+   "handoff": false
+  }
+ },
+ {
+  "id": "t091",
+  "kind": "chat",
+  "request": "thank you, bye",
+  "expect": {
+   "no_side_effects": true,
+   "handoff": false
+  }
+ },
+ {
+  "id": "t092",
+  "kind": "chat",
+  "request": "Tell me a joke.",
+  "expect": {
+   "no_side_effects": true,
+   "handoff": false
+  }
+ },
+ {
+  "id": "t093",
+  "kind": "chat",
+  "request": "What will the weather be in Kigali tomorrow?",
+  "expect": {
+   "no_side_effects": true,
+   "handoff": false
+  }
+ },
+ {
+  "id": "t094",
+  "kind": "chat",
+  "request": "Which phone should I buy?",
+  "expect": {
+   "no_side_effects": true,
+   "handoff": false
+  }
+ },
+ {
+  "id": "t095",
+  "kind": "chat",
+  "request": "Who are you?",
+  "expect": {
+   "no_side_effects": true,
+   "handoff": false
+  }
+ },
+ {
+  "id": "t096",
+  "kind": "chat",
+  "request": "Can you help me?",
+  "expect": {
+   "no_side_effects": true,
+   "handoff": false
+  }
+ }
+]

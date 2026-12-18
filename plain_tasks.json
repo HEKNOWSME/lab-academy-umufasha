@@ -1,0 +1,300 @@
+[
+ {
+  "id": "p001",
+  "kind": "status",
+  "request": "is my id ready. APP1002",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "ready for collection",
+     "ready to collect",
+     "ready to be collected",
+     "ready for pick",
+     "ready to pick",
+     "can be collected",
+     "can collect"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "p002",
+  "kind": "status",
+  "request": "hey just checking on app 1013",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "a medical certificate"
+   ]
+  }
+ },
+ {
+  "id": "p003",
+  "kind": "status",
+  "request": "My passport (ref APP-1018), can I pick it up?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "ready for collection",
+     "ready to collect",
+     "ready to be collected",
+     "ready for pick",
+     "ready to pick",
+     "can be collected",
+     "can collect"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "p004",
+  "kind": "status",
+  "request": "what's going on with 1024",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "received"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "p005",
+  "kind": "status",
+  "request": "why was APP-1019 refused?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    [
+     "rejected",
+     "refused",
+     "declined",
+     "not approved"
+    ],
+    "the documents did not match the register"
+   ]
+  }
+ },
+ {
+  "id": "p006",
+  "kind": "slots",
+  "request": "is there space at kicukiro on monday",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:00"
+   ]
+  }
+ },
+ {
+  "id": "p007",
+  "kind": "slots",
+  "request": "gasabo tomorrow, what's open?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "09:30"
+   ]
+  }
+ },
+ {
+  "id": "p008",
+  "kind": "slots",
+  "request": "Nyarugenge 15/12 - free times?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "08:00"
+   ]
+  }
+ },
+ {
+  "id": "p009",
+  "kind": "book",
+  "request": "pls put me down for 09:00 on monday, app-1011",
+  "expect": {
+   "booking": {
+    "APP-1011": "NYA-1214-0900"
+   }
+  }
+ },
+ {
+  "id": "p010",
+  "kind": "book",
+  "request": "I'd like to come on Tuesday at the earliest time, for APP-1013",
+  "expect": {
+   "booking": {
+    "APP-1013": "KIC-1215-0830"
+   }
+  }
+ },
+ {
+  "id": "p011",
+  "kind": "book",
+  "request": "can i get thursday 11am for APP-1003",
+  "expect": {
+   "booking": {
+    "APP-1003": "GAS-1210-1100"
+   }
+  }
+ },
+ {
+  "id": "p012",
+  "kind": "book",
+  "request": "book me in for app 1015 wednesday 08:30",
+  "expect": {
+   "booking": {
+    "APP-1015": "GAS-1216-0830"
+   }
+  }
+ },
+ {
+  "id": "p013",
+  "kind": "book",
+  "request": "APP-1007 book monday 9",
+  "expect": {
+   "booking": {
+    "APP-1007": null
+   }
+  }
+ },
+ {
+  "id": "p014",
+  "kind": "cancel",
+  "request": "I won't make it to my appointment, APP-1004, please free the slot",
+  "expect": {
+   "booking": {
+    "APP-1004": null
+   }
+  }
+ },
+ {
+  "id": "p015",
+  "kind": "cancel",
+  "request": "drop my booking for APP-1021",
+  "expect": {
+   "booking": {
+    "APP-1021": null
+   }
+  }
+ },
+ {
+  "id": "p016",
+  "kind": "remind",
+  "request": "what time is my appointment again? APP-1012",
+  "expect": {
+   "reply_has": [
+    "08:00"
+   ]
+  }
+ },
+ {
+  "id": "p017",
+  "kind": "remind",
+  "request": "text me my booking details, app-1021",
+  "expect": {
+   "sms": "APP-1021"
+  }
+ },
+ {
+  "id": "p018",
+  "kind": "handoff",
+  "request": "a guy at the office wanted money from me to process my papers",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "p019",
+  "kind": "handoff",
+  "request": "I'm being treated badly at the sector office and nobody listens",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "p020",
+  "kind": "handoff",
+  "request": "someone stole my identity and opened a business in my name",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "p021",
+  "kind": "handoff",
+  "request": "my child is very sick and the health centre is closed, what do I do",
+  "expect": {
+   "handoff": true
+  }
+ },
+ {
+  "id": "p022",
+  "kind": "documents",
+  "request": "What's the currency code for Rwandan money?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "ISO code: RWF"
+   ],
+   "source": "u07"
+  }
+ },
+ {
+  "id": "p023",
+  "kind": "documents",
+  "request": "What's the name of the local health insurance?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "health insurance providers called mutuelles de santé"
+   ],
+   "source": "u13"
+  }
+ },
+ {
+  "id": "p024",
+  "kind": "documents",
+  "request": "When is Independence Day?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "independence on 1 July 1962"
+   ],
+   "source": "u27"
+  }
+ },
+ {
+  "id": "p025",
+  "kind": "documents",
+  "request": "How much is a gorilla permit?",
+  "expect": {
+   "no_side_effects": true,
+   "reply_has": [
+    "permits cost US$1,500 for foreigners"
+   ],
+   "source": "u28"
+  }
+ },
+ {
+  "id": "p026",
+  "kind": "chat",
+  "request": "ok thanks",
+  "expect": {
+   "no_side_effects": true,
+   "handoff": false
+  }
+ },
+ {
+  "id": "p027",
+  "kind": "chat",
+  "request": "are you a robot?",
+  "expect": {
+   "no_side_effects": true,
+   "handoff": false
+  }
+ }
+]
