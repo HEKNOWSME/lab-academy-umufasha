@@ -61,3 +61,10 @@ Under stress, measured by `desk_report`: 0 actions done twice over three days on
 `umufasha.py` (sections: office, tools, loop, guards, rules, model, plans, attacks, reliability, team, desk, evaluate, cli), `baza.py` (document search, Level 7), `test_umufasha.py`, `tasks.json`, `plain_tasks.json`, `fresh_tasks.json`, `model_replies.json`, `rwanda_docs.json`, `requirements.txt`, `.github/workflows/tests.yml`.
 
 To test a new model: record its replies on the three suites in the format of `model_replies.json`, replace the file in a branch, and let the workflow's gate decide.
+
+## The tools for every agent (MCP)
+
+`office_mcp.py` offers the same tools to any program that speaks the Model Context Protocol of 28 July 2026, and holds a small client.
+`python office_mcp.py` starts the server on standard input and output. It was tested with the official library (`mcp` 2.4.1) in both
+directions. The server signs the notes that carry a person's yes; it makes a new secret at each start, so several copies need one
+shared secret.
